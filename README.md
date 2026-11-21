@@ -1,94 +1,128 @@
+
 # 👋 Привет, я Лев Тарасов!
 
 🎯 Frontend-разработчик | Junior+ / Middle  
 📍 Москва / Удалённая работа  
-📅 Активно ищу работу  
+📅 Открыт к предложениям  
 📧 tlfwrk803@gmail.com  
-**Telegram:** [@tlfwrk](https://t.me/tlfwrk )
+**Telegram:** [@tlfwrk](https://t.me/tlfwrk)
 
-🚀 **Чем занимаюсь:**  
-- Разработка масштабируемых и производительных приложений с использованием React , Next.js и TypeScript
-- Реализация сложной клиентской логики с применением Redux Toolkit , React Query и современных паттернов проектирования
-- Интеграция фронтенда с бэкендом через REST API , GraphQL , а также использование WebSockets для реального времени
-- Построение архитектуры приложений с акцентом на чистоту кода, тестирование (Jest , Testing Library ) и поддерживаемость
-- Активное изучение новых технологий и применение их в реальных проектах
+## 🚀 Чем занимаюсь
+
+- Разработка масштабируемых и производительных приложений с использованием React, Next.js и TypeScript.
+- Реализация сложной клиентской логики с Redux Toolkit, TanStack Query и современными паттернами проектирования.
+- Интеграция frontend с backend через REST API и GraphQL (Apollo Client).
+- Работа с WebSockets и gRPC, знакомство с микросервисной архитектурой.
+- Проектирование переиспользуемых компонентов и поддерживаемой архитектуры приложений.
+- Оптимизация производительности, работа с асинхронностью и управление состоянием.
+- Написание тестов с использованием Jest и Testing Library.
 
 ## 🛠 Навыки
 
-### 🔹 Продвинутый уровень
+### 🔹 Основной стек
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square&size=20x20)
-![CSS3]( https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat-square&size=20x20)
-![JavaScript]( https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square&size=20x20)
-![TypeScript]( https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white&style=flat-square&size=20x20)
-![React]( https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=flat-square&size=20x20)
-![Redux]( https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white&style=flat-square&size=20x20)
-![Tailwind CSS]( https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white&style=flat-square&size=20x20)
-![Bootstrap]( https://img.shields.io/badge/Bootstrap-563D7C?logo=bootstrap&logoColor=white&style=flat-square&size=20x20)
-![Git]( https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square&size=20x20)
-![Vite]( https://img.shields.io/badge/Vite-B73BFE?logo=vite&logoColor=white&style=flat-square&size=20x20)
-![Figma]( https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=flat-square&size=20x20)
-![Node.js]( https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square&size=20x20)
-![React Hook Form]( https://img.shields.io/badge/React%20Hook%20Form-EC5990?logo=reacthookform&logoColor=white&style=flat-square&size=20x20)
-![Material UI]( https://img.shields.io/badge/Material%20UI-007FFF?logo=mui&logoColor=white&style=flat-square&size=20x20)
-![SCSS]( https://img.shields.io/badge/Sass-CC6699?logo=sass&logoColor=white&style=flat-square&size=20x20)
-![styled-components]( https://img.shields.io/badge/styled--components-DB7093?logo=styledcomponents&logoColor=white&style=flat-square&size=20x20)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white&style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?logo=redux&logoColor=white&style=flat-square)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?logo=sass&logoColor=white&style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white&style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
 
-### 🔸 Средний уровень
+### 🔸 Frontend-инструменты и библиотеки
 
-![React Query]( https://img.shields.io/badge/React_Query-FF4154?logo=reactquery&logoColor=white&style=flat-square&size=20x20)
-![JWT](https://img.shields.io/badge/JWT-000000?logo=auth0&logoColor=white&style=flat-square&size=20x20)
-![WebSockets](https://img.shields.io/badge/WebSockets-000000?logo=websockets&logoColor=white&style=flat-square&size=20x20)
-![Next.js]( https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square&size=20x20)
-![Express]( https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white&style=flat-square&size=20x20)
-![PostgreSQL]( https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white&style=flat-square&size=20x20)
-![MySQL]( https://img.shields.io/badge/MySQL-005C84?logo=mysql&logoColor=white&style=flat-square&size=20x20)
-![Sequelize]( https://img.shields.io/badge/Sequelize-52B0E7?logo=sequelize&logoColor=white&style=flat-square&size=20x20)
-![Prisma]( https://img.shields.io/badge/Prisma-3982CE?logo=prisma&logoColor=white&style=flat-square&size=20x20)
-![Storybook]( https://img.shields.io/badge/Storybook-FF4785?logo=storybook&logoColor=white&style=flat-square&size=20x20)
-![NestJS]( https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=flat-square&size=20x20)
-![Jest]( https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white&style=flat-square&size=20x20)
-![MiniIO](https://img.shields.io/badge/MinIO-0095FF?logo=minio&logoColor=white&style=flat-square&size=20x20)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?logo=reactquery&logoColor=white&style=flat-square)
+![Apollo Client](https://img.shields.io/badge/Apollo_Client-311C87?logo=apollographql&logoColor=white&style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white&style=flat-square)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?logo=reacthookform&logoColor=white&style=flat-square)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?logo=mui&logoColor=white&style=flat-square)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?logo=bootstrap&logoColor=white&style=flat-square)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?logo=framer&logoColor=white&style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=flat-square)
 
-### ⚪ Базовый уровень
+### 🔸 Backend и инфраструктура
 
-![GraphQL]( https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white&style=flat-square&size=20x20)
-![Apollo](https://img.shields.io/badge/Apollo-312EFF?logo=apollostack&logoColor=white&style=flat-square&size=20x20)
-![Docker]( https://img.shields.io/badge/Docker-2CA5E0?logo=docker&logoColor=white&style=flat-square&size=20x20)
-![Redis]( https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=flat-square&size=20x20)
-![PHP]( https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white&style=flat-square&size=20x20)
-![Testing Library]( https://img.shields.io/badge/Testing%20Library-E33332?logo=testinglibrary&logoColor=white&style=flat-square&size=20x20)
-![WebdriverIO]( https://img.shields.io/badge/WebdriverIO-EA5906?logo=webdriverio&logoColor=white&style=flat-square&size=20x20)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=flat-square)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?logo=google&logoColor=white&style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white&style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?logo=mysql&logoColor=white&style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=flat-square)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?logo=prisma&logoColor=white&style=flat-square)
+![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?logo=typeorm&logoColor=white&style=flat-square)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?logo=minio&logoColor=white&style=flat-square)
 
-## 📚 Образование  
-- 🎓 Среднее образование
+### 🔸 API и архитектура
 
-🌍 Языки  
-- 🇷🇺 Русский — родной  
-- 🇬🇧 Английский — B2 (Upper-intermediate)
+- REST API
+- GraphQL
+- Apollo Client
+- WebSockets
+- gRPC
+- JWT / Authentication
+- Microservices Architecture
 
-## 💼 Опыт  
-**Frontend-разработчик | 1 год опыта**  
-Разработка клиентской части веб-приложений на HTML, CSS, JavaScript и современных фреймворках.  
-- Верстка интерфейсов (SCSS, Tailwind CSS)  
-- Разработка компонентов и приложений на React  
-- Интеграция с backend через REST API
-- Использование Git для контроля версий  
-- Командная разработка, работа с задачами в Jira
+### 🔸 Тестирование
 
-## 🧑‍💻 О себе  
-Frontend-разработчик с опытом работы 1 год.
-Активно изучаю новые технологии и пишу сложные проекты с использованием JWT , WebSockets , а также современных фреймворков и библиотек, таких как Next.js , React , Redux , Tailwind CSS и других.
+![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white&style=flat-square)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?logo=testinglibrary&logoColor=white&style=flat-square)
+![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?logo=webdriverio&logoColor=white&style=flat-square)
 
-В свободное время занимаюсь калистеникой , бегом и увлекаюсь чтением — в том числе технической и развивающей литературы.
+## 💼 Опыт работы
 
-## 📊 GitHub Статистика  
+**Frontend / Fullstack-разработка | Коммерческий опыт**
 
-#### 🏫 Наиболее используемые языки  
-![GitHub Languages]( https://github-readme-stats.vercel.app/api/top-langs/?username=Guessler&layout=compact&theme=radical)
+- Разработка корпоративных сайтов и интерактивных каталогов.
+- Создание адаптивных интерфейсов и сложных UI-компонентов.
+- Разработка клиентской логики на React, Next.js и Vanilla JavaScript.
+- Интеграция с backend через REST API и GraphQL.
+- Работа с архитектурой приложений, асинхронностью и управлением состоянием.
+- Оптимизация производительности и поддерживаемости кода.
 
-#### 📦 Статистика репозиториев  
-![GitHub Stats]( https://github-readme-stats.vercel.app/api?username=Guessler&show_icons=true&theme=radical)
+**Проекты:**
+- [РУСЧК](https://ruschk.ru/)
+- [ECOTECH](https://ecotechstroy.ru/)
+- [VVREM](https://vvrem.ru/)
+- [PERCAR](https://percar.ru/)
+- [SOUEAST](https://soueast-nzv.ru/)
 
-## 🎯 Цель  
-Получить возможность присоединиться к динамично развивающейся команде на позицию **junior/middle frontend-разработчика** с возможностью участия в реальных проектах и дальнейшего карьерного роста.
+## 🧑‍💻 О себе
+
+Frontend-разработчик с коммерческим опытом разработки веб-приложений и интерфейсов. Основное направление — React, Next.js и TypeScript.
+
+Уделяю внимание архитектуре приложений, качеству кода, производительности и удобству пользовательских интерфейсов. Имею опыт взаимодействия с backend, работы с API и проектирования клиентской части приложений.
+
+Интересуюсь fullstack-разработкой, микросервисной архитектурой и современными подходами к построению распределённых систем.
+
+В свободное время занимаюсь калистеникой, бегом и чтением технической и художественной литературы.
+
+## 📚 Образование
+
+🎓 Колледж предпринимательства №11  
+Информационные системы и программирование  
+Окончание: 2027
+
+## 🌍 Языки
+
+- 🇷🇺 Русский — родной
+- 🇬🇧 Английский — B2
+
+## 📊 GitHub Statistics
+
+### 🏫 Наиболее используемые языки
+
+![GitHub Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Guessler&layout=compact&theme=radical)
+
+### 📦 Статистика репозиториев
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Guessler&show_icons=true&theme=radical)
+
+## 🎯 Цель
+
+Развиваться как Frontend-разработчик, участвовать в создании сложных веб-приложений, совершенствовать навыки проектирования архитектуры и работать над технически интересными продуктами.
